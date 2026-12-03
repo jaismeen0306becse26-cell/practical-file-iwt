@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chitkara University News Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      text-align: center;
+    }
+    header {
+      background-color: darkblue;
+      color: white;
+      padding: 2vh 2vw;
+    }
+    .news {
+      display: flex;
+      flex-direction: column;
+      width: 90%;
+      margin: 1em auto;
+      gap: 1em;
+    }
+    .box {
+      flex: 1;
+      border: 1px solid gray;
+      border-radius: 10px;
+      padding: 1em;
+      background-color: lightyellow;
+    }
+
+    /* Tablet */
+    @media (min-width: 600px) {
+      .news {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .box {
+        flex: 1 1 40%;
+      }
+    }
+
+    /* Desktop */
+    @media (min-width: 992px) {
+      .box {
+        flex: 1 1 20%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Chitkara University</h1>
+    <p>News Portal (Sample News)</p>
+  </header>
+
+  <div class="news">
+    <div class="box">
+      <h2>Academics</h2>
+      <p>Sample news: The new timetable is available.</p>
+    </div>
+
+    <div class="box">
+      <h2>Sports</h2>
+      <p>Sample news: Sports practice starts this week.</p>
+    </div>
+
+    <div class="box">
+      <h2>Events</h2>
+      <p>Sample news: A coding event will be held soon.</p>
+    </div>
+
+    <div class="box">
+      <h2>Library</h2>
+      <p>Sample news: New books have been added.</p>
+    </div>
+  </div>
+
+</body>
+</html>
