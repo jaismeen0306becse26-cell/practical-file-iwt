@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Brief Introduction-->
+    <h1><marks>Personal Information</marks></h1>
+    <p>NAME           :Jaismeen Sharma</p>
+    <p>AGE            : 17</p>
+    <p>MOTHER'S NAME  : Seena Devi</p>
+    <p>MOTHER'S NAME  : Harwinderpal</p>
+    <p>HOBBIES        :<b>Reading Books,Music</b></p>
+    <br>
+    <hr>
+    <!--LOCATION-->
+    <address>
+        <p>HOUSE NO.   : 83</p>
+        <p>STREET NO.  : 3</p>
+        <p>LOCALITY   :Khanpur</p>
+        <p>DISTRICT    : Patiala</p>
+        <p>STATE       : Punjab</p>
+
+    </address>
+    <BR>
+    <HR>
+        <!--Personality Traits-->
+        <p>STRENGTHS   : Honesty</p>
+        <p>WEAKNESS    : Family</p>
+        <p>QUALITIES   : <i>Enthusiastic,Hardworking</i></p>
+    <br>
+    <hr>
+<!--Education-->
+    <p>SCHOOL  : adharshila the foundation</p>
+    <p>COLLEGE : Chitkara University</p>
+ <br>
+ <hr>
+ <!--grades-->
+ <p>Class 10<sup>th</sup> : 95%</p>
+ <p>Class 12<sup>th</sup> : 83%</p>
+
+</body>
+</html>
+
