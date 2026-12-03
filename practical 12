@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chitkara University Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      background-color: lightyellow;
+      text-align: center;
+    }
+    .card {
+      display: inline-block;
+      vertical-align: top;
+      width: 250px;
+      height: 200px;
+      margin: 15px;
+      padding: 20px;
+      border: 2px solid darkblue;
+      border-radius: 10px;
+      background-color: white;
+      box-sizing: border-box;
+    }
+    h2 {
+      color: darkblue;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Chitkara University</h1>
+  <p>Student Services</p>
+
+  <div class="card">
+    <h2>Library</h2>
+    <p>Students can read and borrow books for their studies.</p>
+  </div>
+
+  <div class="card">
+    <h2>Hostel</h2>
+    <p>Rooms are provided for students to stay.</p>
+  </div>
+
+  <div class="card">
+    <h2>Transport</h2>
+    <p>Bus service helps students travel to the campus.</p>
+  </div>
+
+</body>
+</html>
+
+
+
+
