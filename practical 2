@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSE Department</title>
+</head>
+<body>
+
+    <header>
+        <h1>Department of Computer Science and Engineering</h1>
+    </header>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>
+            The CSE department offers a B.Tech program in programming,
+            databases, networks and web technologies.
+        </p>
+    </section>
+
+    <section id="courses">
+        <h2>Courses</h2>
+
+        <article>
+            <h3>Data Structures</h3>
+            <p>Arrays, stacks, queues, linked lists and trees.</p>
+        </article>
+
+        <article>
+            <h3>DBMS</h3>
+            <p>SQL, ER diagrams and normalization.</p>
+        </article>
+
+        <article>
+            <h3>Computer Networks</h3>
+            <p>OSI model, TCP/IP and HTTP.</p>
+        </article>
+    </section>
+
+    <aside>
+        <h3>Notices</h3>
+        <p>Lab exams start next week.</p>
+    </aside>
+
+    <footer id="contact">
+        <p>Email: cse@college.edu</p>
+    </footer>
+
+</body>
+</html>
+
+
