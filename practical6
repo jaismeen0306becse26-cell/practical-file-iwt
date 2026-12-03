@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration - Chitkara University</title>
+</head>
+<body>
+
+    <h1>Chitkara University</h1>
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <!-- required and maxlength -->
+        Name: <input type="text" name="name" required maxlength="30" placeholder="Enter your name"> <br><br>
+
+        <!-- email type validation -->
+        Email: <input type="email" name="email" required placeholder="Enter your email"> <br><br>
+
+        <!-- pattern: only 10 digits -->
+        Phone: <input type="text" name="phone" pattern="[0-9]{10}" title="Enter 10 digit number" required> <br><br>
+
+        <!-- minlength and maxlength -->
+        Password: <input type="password" name="pass" minlength="6" maxlength="12" required> <br><br>
+
+        <!-- min and max -->
+        Age: <input type="number" name="age" min="17" max="30" required> <br><br>
+
+        <!-- date type -->
+        Date of Birth: <input type="date" name="dob" required> <br><br>
+
+        <!-- radio button with required -->
+        Gender:
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <!-- dropdown with required -->
+        Course:
+        <select name="course" required>
+            <option value="">--Select--</option>
+            <option>B.Tech CSE</option>
+            <option>B.Tech ECE</option>
+            <option>BCA</option>
+            <option>MBA</option>
+        </select>
+        <br><br>
+
+        <!-- checkbox with required -->
+        <input type="checkbox" name="agree" required> I agree to the terms and conditions
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
+
