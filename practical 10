@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Demo - Chitkara University</title>
+
+  <!-- EXTERNAL CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- INTERNAL CSS -->
+  <style>
+    /* Element selector */
+    h2 { color: rgb(30, 58, 138); font-size: 1.5em; }
+
+    /* Class selector */
+    .highlight { background-color: yellow; padding: 5px; }
+
+    /* ID selector */
+    #notice { color: #cc0000; font-weight: bold; }
+
+    /* Group selector */
+    h3, h4 { color: hsl(120, 60%, 30%); }
+
+    /* Descendant selector */
+    div p { font-style: italic; }
+  </style>
+</head>
+<body>
+
+  <h1>Chitkara University</h1>
+
+  <!-- INLINE CSS -->
+  <p style="color: green; font-size: 18px; text-align: center;">
+    This paragraph is styled using inline CSS.
+  </p>
+
+  <h2>Internal CSS Section</h2>
+  <p class="highlight">This text uses a class selector.</p>
+  <p id="notice">This text uses an ID selector.</p>
+
+  <h3>Group Selector Heading 3</h3>
+  <h4>Group Selector Heading 4</h4>
+
+  <div>
+    <p>This paragraph is inside a div (descendant selector).</p>
+  </div>
+
+  <h2>External CSS Section</h2>
+  <p class="text-style">This paragraph is styled by the external stylesheet.</p>
+  <p class="units">This paragraph shows different CSS units.</p>
+
+</body>
+</html>
+
