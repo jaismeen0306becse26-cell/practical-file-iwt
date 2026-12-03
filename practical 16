@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animations</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #f4f4f4; }
+    h1 { animation: slideDown 1s ease-out; }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .loader {
+      width: 40px; height: 40px; margin: 20px auto;
+      border: 5px solid #ccc; border-top-color: blue;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    img { width: 200px; transition: transform 0.5s; }
+    img:hover { transform: scale(1.2) rotate(5deg); }
+    button {
+      padding: 10px 25px; border: none; background: blue; color: white;
+      transition: background 0.3s, transform 0.3s;
+    }
+    button:hover { background: green; transform: translateY(-5px); }
+    .card {
+      width: 220px; margin: 30px auto; padding: 20px; background: white;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    .card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px gray; }
+  </style>
+</head>
+<body>
+  <h1>CSS Animation Demo</h1>
+  <div class="loader"></div>
+  <img src="photo.jpg" alt="Sample photo">
+  <br><br>
+  <button>Hover Me</button>
+  <div class="card">
+    <h3>Animated Card</h3>
+    <p>Hover to lift the card.</p>
+  </div>
+</body>
+</html>
+
+
