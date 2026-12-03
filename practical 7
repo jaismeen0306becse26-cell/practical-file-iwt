@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web Technology course page: topics covered in HTML, CSS and Bootstrap.">
+    <meta name="keywords" content="Chitkara University, Web Technology, HTML, CSS, Bootstrap">
+    <meta name="author" content="Jaismeen Sharma">
+    <meta name="robots" content="index, follow">
+    <title>Web Technology Course | Chitkara University</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        body { font-family: Arial; margin: 0; text-align: center; line-height: 1.5; }
+        header, footer { background-color: darkblue; color: white; padding: 10px; }
+        nav { background-color: lightgray; padding: 10px; }
+        nav a { color: black; margin: 10px; }
+        section { border: 1px solid gray; border-radius: 8px; margin: 15px; padding: 10px; }
+        ul { list-style-position: inside; padding: 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Web Technology Course</h1>
+        <p>Chitkara University</p>
+    </header>
+
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#topics">Topics</a>
+        <a href="#outcomes">Outcomes</a>
+    </nav>
+
+    <main>
+        <article>
+            <section id="overview">
+                <h2>Course Overview</h2>
+                <p>This course teaches the basics of creating webpages.</p>
+            </section>
+
+            <section id="topics">
+                <h2>Course Topics</h2>
+                <h3>Frontend Basics</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>Bootstrap</li>
+                </ul>
+            </section>
+
+            <section id="outcomes">
+                <h2>Learning Outcomes</h2>
+                <p>Students will be able to design simple and responsive webpages.</p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>Student practical project - Experiment 8</p>
+    </footer>
+</body>
+</html>
+
+
