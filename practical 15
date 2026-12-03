@@ -1,0 +1,25 @@
+: <!DOCTYPE html>
+<html>
+<head>
+  <title>Experiment 16</title>
+  <style>
+    a:hover {
+      color: red;
+    }
+    h1::before {
+      content: "Welcome to ";
+    }
+    h1::after {
+      content: " Portal";
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Chitkara University</h1>
+  <a href="#">Home</a>
+
+</body>
+</html>
+
+
