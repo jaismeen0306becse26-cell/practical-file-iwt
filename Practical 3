@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Information</title>
+</head>
+<body>
+
+    <h1>CSE Subjects</h1>
+
+    <!-- Navigation links -->
+    <a href="#list">Subjects</a> |
+    <a href="#table">Table</a> |
+    <a href="#link">Link</a>
+
+    <h2 id="list">Subject List</h2>
+
+    <!-- Unordered and nested list -->
+    <ul>
+        <li>Programming
+            <ul>
+                <li>C</li>
+                <li>Java</li>
+            </ul>
+        </li>
+        <li>Web Technology
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </li>
+    </ul>
+
+    <!-- Ordered list -->
+    <h3>Semester Order</h3>
+    <ol>
+        <li>Programming</li>
+        <li>Web Technology</li>
+        <li>DBMS</li>
+    </ol>
+
+    <h2 id="table">Subject Table</h2>
+
+    <!-- Table -->
+    <table border="1">
+        <tr>
+            <th>Subject</th>
+            <th>Credits</th>
+        </tr>
+        <tr>
+            <td>Programming</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>Web Technology</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>DBMS</td>
+            <td>3</td>
+        </tr>
+    </table>
+
+    <h2 id="link">Link</h2>
+
+    <!-- Hyperlink -->
+    <a href="https://www.w3schools.com">Visit W3Schools</a>
+
+</body>
+</html>
+
