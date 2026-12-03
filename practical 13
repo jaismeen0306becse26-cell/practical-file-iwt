@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chitkara University Food Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      background-color: lightyellow;
+      text-align: center;
+    }
+    .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+    .item {
+      flex: 1 1 200px;
+      max-width: 300px;
+      background-color: white;
+      border: 2px solid darkblue;
+      border-radius: 10px;
+      padding: 15px;
+    }
+    h2 {
+      color: darkblue;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Chitkara University</h1>
+  <p>Food Menu</p>
+
+  <div class="menu">
+    <div class="item">
+      <h2>Sandwich</h2>
+      <p>Price: Rs. 40</p>
+    </div>
+
+    <div class="item">
+      <h2>Burger</h2>
+      <p>Price: Rs. 50</p>
+    </div>
+
+    <div class="item">
+      <h2>Dosa</h2>
+      <p>Price: Rs. 60</p>
+    </div>
+
+    <div class="item">
+      <h2>Coffee</h2>
+      <p>Price: Rs. 30</p>
+    </div>
+  </div>
+
+</body>
+</html>
+
